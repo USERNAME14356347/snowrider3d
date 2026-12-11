@@ -1,39 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Snow Rider 3D Unblocked</title>
-
-    <meta name="description" content="Play Snow Rider 3D online!">
-
-    <link rel="shortcut icon" href="TemplateData/favicon.ico">
-    <link rel="stylesheet" href="TemplateData/style.css">
-
-    <style>
-        html, body {
-            margin: 0;
-            padding: 0;
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
-            background: #000;
-        }
-
-        .webgl-content {
-            width: 100%;
-            height: 100%;
-        }
-
-        #gameContainer {
-            width: 100%;
-            height: 100%;
-            margin: 0 auto;
-        }
-    </style>
-
-    <script src="TemplateData/UnityProgress.js"></script>
-    <script src="Build/UnityLoader.js"></script>
-</
-
+<meta charset="utf-8">
+<title>SnowRider3D</title>
+<link rel="stylesheet" href="TemplateData/style.css">
+</head>
+<body>
+<script src="TemplateData/UnityProgress.js"></script>
+<script src="Build/UnityLoader.js"></script>
+<script>
+var gameInstance = UnityLoader.instantiate("gameContainer", "Build/SnowRider3D-gd-1.json", {onProgress: UnityProgress, Module:{onRuntimeInitialized: function() {UnityProgress(gameInstance, "complete")}}});
+</script>
+<div class="webgl-content">
+  <div id="gameContainer" style="width: 100%; height: 100%; margin: auto"></div>
+</div>
+</body>
+</html>
